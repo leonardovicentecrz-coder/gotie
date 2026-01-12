@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - LAVA Tech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .service-detail {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-bottom: 80px;
+            padding: 0;
+            background: transparent;
+            border-radius: 0;
+            border-left: none;
+        }
+        
+        .service-header {
+            position: relative;
+            height: 350px;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 15px 60px rgba(255, 107, 53, 0.3);
+        }
+        
+        .service-header img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.5);
+        }
+        
+        .service-header-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.85) 0%, rgba(255, 69, 0, 0.85) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .service-header-icon {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+        }
+        
+        .service-header h2 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            background: none;
+            -webkit-text-fill-color: white;
+        }
+        
+        .service-header p {
+            font-size: 1.3rem;
+            color: white;
+            max-width: 700px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .service-body {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.03) 0%, rgba(247, 147, 30, 0.03) 100%);
+            padding: 50px;
+            border-radius: 25px;
+            border-left: 5px solid var(--primary-color);
+        }
+        
+        @media (max-width: 768px) {
+            .service-header {
+                height: 300px;
+            }
+            
+            .service-header-icon {
+                font-size: 3.5rem;
+            }
+            
+            .service-header h2 {
+                font-size: 2rem;
+            }
+            
+            .service-header p {
+                font-size: 1.1rem;
+            }
+            
+            .service-body {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <div class="logo-text">
+                    <h1>LAVA</h1>
+                    <span class="tagline">Tech Solutions</span>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="servicios.html" class="nav-link active">Servicios</a></li>
+                <li><a href="portafolio.html" class="nav-link">Portafolio</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header de Página -->
+    <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1600&h=600&fit=crop'); background-size: cover; background-position: center; position: relative;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(26, 26, 26, 0.75) 0%, rgba(50, 30, 20, 0.75) 100%);"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <h1>Nuestros Servicios</h1>
+            <p>Soluciones tecnológicas integrales para impulsar tu empresa al siguiente nivel</p>
+        </div>
+    </section>
+
+    <!-- Servicios Detallados -->
+    <section class="services-detailed">
+        <div class="container">
+            <!-- Desarrollo Web -->
+            <div class="service-detail">
+                <div class="service-header">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=400&fit=crop" alt="Desarrollo Web">
+                    <div class="service-header-overlay">
+                        <div class="service-header-icon">🌐</div>
+                        <h2>Desarrollo Web Corporativo</h2>
+                        <p>Creamos sitios web profesionales que reflejan la identidad de tu marca y convierten visitantes en clientes</p>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <h3>¿Qué incluye?</h3>
+                    <ul class="feature-list">
+                        <li><strong>Diseño Responsive:</strong> Tu sitio se verá perfecto en cualquier dispositivo (móvil, tablet, desktop)</li>
+                        <li><strong>Optimización SEO:</strong> Posicionamiento en buscadores para mayor visibilidad</li>
+                        <li><strong>Velocidad Optimizada:</strong> Carga rápida para mejor experiencia de usuario</li>
+                        <li><strong>Panel de Administración:</strong> Gestiona tu contenido fácilmente sin conocimientos técnicos</li>
+                        <li><strong>Integración de Analytics:</strong> Mide el rendimiento de tu sitio en tiempo real</li>
+                        <li><strong>Formularios de Contacto:</strong> Captura leads y comunicación directa con clientes</li>
+                        <li><strong>Blog Corporativo:</strong> Comparte noticias y contenido relevante</li>
+                    </ul>
+                    
+                    <h3>Tecnologías que utilizamos:</h3>
+                    <p>HTML5, CSS3, JavaScript, React, Vue.js, WordPress, PHP, Node.js</p>
+                    
+                    <div class="service-pricing">
+                        <strong>Desde $5,500</strong> | Tiempo estimado: 7-15 semanas
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aplicaciones Empresariales -->
+            <div class="service-detail">
+                <div class="service-header">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1200&h=400&fit=crop" alt="Aplicaciones Empresariales">
+                    <div class="service-header-overlay">
+                        <div class="service-header-icon">📱</div>
+                        <h2>Aplicaciones Empresariales a Medida</h2>
+                        <p>Desarrollamos software personalizado que automatiza procesos y aumenta la eficiencia de tu organización</p>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <h3>¿Qué incluye?</h3>
+                    <ul class="feature-list">
+                        <li><strong>Análisis de Procesos:</strong> Estudiamos tu flujo de trabajo actual</li>
+                        <li><strong>Diseño Personalizado:</strong> Interfaz intuitiva adaptada a tus necesidades</li>
+                        <li><strong>Gestión de Usuarios:</strong> Control de accesos y permisos por roles</li>
+                        <li><strong>Base de Datos Robusta:</strong> Almacenamiento seguro y escalable</li>
+                        <li><strong>Reportes y Dashboards:</strong> Visualización de datos en tiempo real</li>
+                        <li><strong>Integraciones API:</strong> Conexión con sistemas existentes</li>
+                        <li><strong>Aplicaciones Móviles:</strong> iOS y Android nativos o híbridos</li>
+                    </ul>
+                    
+                    <h3>Ejemplos de aplicaciones:</h3>
+                    <p>CRM personalizado, sistemas de inventario, plataformas de gestión interna, apps de recursos humanos, herramientas de productividad</p>
+                    
+                    <div class="service-pricing">
+                        <strong>Desde $8,000</strong> | Tiempo estimado: 8-16 semanas
+                    </div>
+                </div>
+            </div>
+
+            <!-- E-commerce -->
+            <div class="service-detail">
+                <div class="service-header">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&h=400&fit=crop" alt="E-commerce">
+                    <div class="service-header-overlay">
+                        <div class="service-header-icon">🛒</div>
+                        <h2>Plataformas E-commerce</h2>
+                        <p>Tiendas online completas con todo lo necesario para vender tus productos o servicios en internet</p>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <h3>¿Qué incluye?</h3>
+                    <ul class="feature-list">
+                        <li><strong>Catálogo de Productos:</strong> Gestión ilimitada de productos con imágenes y descripciones</li>
+                        <li><strong>Carrito de Compras:</strong> Sistema intuitivo de compra</li>
+                        <li><strong>Pasarelas de Pago:</strong> Stripe, PayPal, tarjetas de crédito/débito</li>
+                        <li><strong>Gestión de Inventario:</strong> Control automático de stock</li>
+                        <li><strong>Sistema de Envíos:</strong> Integración con transportistas</li>
+                        <li><strong>Panel de Ventas:</strong> Seguimiento de pedidos y métricas</li>
+                        <li><strong>Marketing Digital:</strong> Cupones, descuentos, campañas promocionales</li>
+                        <li><strong>Seguridad SSL:</strong> Certificado de seguridad incluido</li>
+                    </ul>
+                    
+                    <h3>Plataformas:</h3>
+                    <p>WooCommerce, Shopify, Magento, desarrollo personalizado</p>
+                    
+                    <div class="service-pricing">
+                        <strong>Desde $4,500</strong> | Tiempo estimado: 6-12 semanas
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cloud y Hosting -->
+            <div class="service-detail">
+                <div class="service-header">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&h=400&fit=crop" alt="Cloud Solutions">
+                    <div class="service-header-overlay">
+                        <div class="service-header-icon">☁️</div>
+                        <h2>Soluciones Cloud y Hosting</h2>
+                        <p>Migramos y gestionamos tu infraestructura en la nube para mayor escalabilidad, seguridad y ahorro de costos</p>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <h3>¿Qué incluye?</h3>
+                    <ul class="feature-list">
+                        <li><strong>Migración a la Nube:</strong> Transferencia segura de tus sistemas</li>
+                        <li><strong>Configuración de Servidores:</strong> AWS, Google Cloud, Azure</li>
+                        <li><strong>Balanceo de Carga:</strong> Distribución eficiente del tráfico</li>
+                        <li><strong>Backups Automáticos:</strong> Respaldos diarios de tus datos</li>
+                        <li><strong>Monitoreo 24/7:</strong> Vigilancia constante del rendimiento</li>
+                        <li><strong>Escalabilidad:</strong> Recursos que crecen según tus necesidades</li>
+                        <li><strong>CDN Global:</strong> Entrega rápida de contenido en todo el mundo</li>
+                    </ul>
+                    
+                    <div class="service-pricing">
+                        <strong>Desde $500/mes</strong> | Configuración inicial incluida
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ciberseguridad -->
+            <div class="service-detail">
+                <div class="service-header">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&h=400&fit=crop" alt="Ciberseguridad">
+                    <div class="service-header-overlay">
+                        <div class="service-header-icon">🔒</div>
+                        <h2>Ciberseguridad Empresarial</h2>
+                        <p>Protegemos tu empresa contra amenazas digitales con soluciones de seguridad de última generación</p>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <h3>¿Qué incluye?</h3>
+                    <ul class="feature-list">
+                        <li><strong>Auditoría de Seguridad:</strong> Análisis completo de vulnerabilidades</li>
+                        <li><strong>Firewall Avanzado:</strong> Protección perimetral contra ataques</li>
+                        <li><strong>Protección DDoS:</strong> Defensa contra ataques de denegación de servicio</li>
+                        <li><strong>Certificados SSL/TLS:</strong> Encriptación de datos en tránsito</li>
+                        <li><strong>Gestión de Accesos:</strong> Autenticación de dos factores (2FA)</li>
+                        <li><strong>Monitoreo de Amenazas:</strong> Detección proactiva de intrusiones</li>
+                        <li><strong>Capacitación:</strong> Formación en buenas prácticas de seguridad</li>
+                    </ul>
+                    
+                    <div class="service-pricing">
+                        <strong>Desde $2000/mes</strong> | Auditoría inicial incluida
+                    </div>
+                </div>
+            </div>
+
+            <!-- Consultoría IT -->
+            <div class="service-detail">
+                <div class="service-header">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=400&fit=crop" alt="Consultoría IT">
+                    <div class="service-header-overlay">
+                        <div class="service-header-icon">📊</div>
+                        <h2>Consultoría IT Estratégica</h2>
+                        <p>Te ayudamos a tomar las mejores decisiones tecnológicas para optimizar procesos y reducir costos</p>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <h3>¿Qué incluye?</h3>
+                    <ul class="feature-list">
+                        <li><strong>Diagnóstico Tecnológico:</strong> Evaluación de tu infraestructura actual</li>
+                        <li><strong>Plan de Transformación Digital:</strong> Hoja de ruta personalizada</li>
+                        <li><strong>Selección de Tecnologías:</strong> Recomendaciones de herramientas y plataformas</li>
+                        <li><strong>Optimización de Procesos:</strong> Automatización y mejora de workflows</li>
+                        <li><strong>Análisis Costo-Beneficio:</strong> ROI de inversiones tecnológicas</li>
+                        <li><strong>Gestión de Proyectos:</strong> Supervisión de implementaciones</li>
+                        <li><strong>Capacitación de Equipos:</strong> Formación en nuevas tecnologías</li>
+                    </ul>
+                    
+                    <div class="service-pricing">
+                        <strong>Desde $1,200/sesión</strong> | Paquetes mensuales disponibles
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-final">
+        <div class="container">
+            <h2>¿Necesitas una solución a medida?</h2>
+            <p>Cada negocio es único. Contáctanos para una propuesta personalizada</p>
+            <button class="btn-primary" onclick="window.location.href='contacto.html'">Solicitar Cotización</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon"></div>
+                        <div class="logo-text">
+                            <h1>LAVA</h1>
+                            <span class="tagline">Tech Solutions</span>
+                        </div>
+                    </div>
+                    <p style="margin-top: 20px;">Transformando empresas a través de la tecnología</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="portafolio.html">Portafolio</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>📧 lava12@gmail.com</li>
+                        <li>📱 +52 5611191264</li>
+                        <li>📍 Tecamac, Mexico</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LAVA Tech Solutions. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
